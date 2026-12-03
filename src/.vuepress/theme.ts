@@ -40,6 +40,7 @@ export default hopeTheme({
     intro: "/intro.html",
     medias: {
       Twitter: "https://twitter.com/aoe190927_2nd",
+      Instagram: "https://www.instagram.com/aoe190927/"
     },
   },
 
