@@ -5,7 +5,7 @@ icon: house
 title: TOP
 heroImage: /assets/images/aoeback.png
 bgImage: /assets/images/maincover.png
-heroText: 世界一可愛い青江のお城
+heroText: セミゼミナール
 tagline: プレイ日記と幻覚ログ
 heroFullScreen: true
 projects:
@@ -25,5 +25,5 @@ projects:
     name: 幻覚
     desc: にっかり青江に関する幻覚まとめ
 
-footer: aoe190927
+footer: aoe190927_2nd / kokeroyama
 ---
