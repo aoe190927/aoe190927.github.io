@@ -15,5 +15,6 @@ export default defineUserConfig({
   // shouldPrefetch: false,
    head: [
     ['meta', { name: 'robots', content: 'noindex' }],
+    ['link', { rel: 'icon', href: '/assets/三浦.png' }],
   ],
 });
