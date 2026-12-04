@@ -26,4 +26,5 @@ projects:
     desc: にっかり青江に関する幻覚まとめ
 
 footer: aoe190927_2nd / kokeroyama
+copyright: false
 ---
