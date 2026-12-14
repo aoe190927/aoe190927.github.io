@@ -10,7 +10,7 @@ export default hopeTheme({
     name: "三浦",
   },
 
-  logo: "/aoelogo.png",
+  logo: "/aoelogo.jpg",
 
   repo: "aoe190927/aoe190927.github.io",
 
@@ -24,7 +24,7 @@ export default hopeTheme({
 
   footer: "aoe190927",
 
-  displayFooter: true,
+  displayFooter: false,
 
   encrypt: {
     config: {
