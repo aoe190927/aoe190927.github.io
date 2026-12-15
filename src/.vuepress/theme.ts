@@ -10,7 +10,7 @@ export default hopeTheme({
     name: "三浦",
   },
 
-  logo: "/aoelogo.jpg",
+  logo: "/aoelogo.png",
 
   repo: "aoe190927/aoe190927.github.io",
 
