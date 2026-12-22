@@ -1,6 +1,6 @@
 ---
 icon: circle-info
-cover: /assets/images/maincover.png
+cover: /assets/images/aoenarabu.jpeg
 date: 2026-11-5
 sticky: true
 star: true
